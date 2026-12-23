@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T10:57:26.976Z",
+  "ts": "2026-12-23T17:50:32.174Z",
   "overall": "down",
   "results": [
     {
@@ -8,8 +8,8 @@
       "url": "https://www.catholicowned.com/us",
       "state": "up",
       "status": 200,
-      "ttfb": 863,
-      "total": 915,
+      "ttfb": 1528,
+      "total": 1602,
       "edge": "lax1",
       "warnMs": 3000,
       "service": "Catholic Owned — Production"
@@ -20,8 +20,8 @@
       "url": "https://www.catholicowned.com/us/directory",
       "state": "up",
       "status": 200,
-      "ttfb": 841,
-      "total": 893,
+      "ttfb": 1466,
+      "total": 1554,
       "edge": "lax1",
       "warnMs": 3000,
       "service": "Catholic Owned — Production"
@@ -32,8 +32,8 @@
       "url": "https://api.catholicowned.com/health",
       "state": "up",
       "status": 200,
-      "ttfb": 548,
-      "total": 549,
+      "ttfb": 304,
+      "total": 304,
       "edge": "lax1",
       "warnMs": 1500,
       "service": "Catholic Owned — Production"
@@ -44,8 +44,8 @@
       "url": "https://v3-admin.catholicowned.com/",
       "state": "down",
       "status": 301,
-      "ttfb": 507,
-      "total": 508,
+      "ttfb": 298,
+      "total": 298,
       "edge": "lax1",
       "warnMs": 2000,
       "service": "Catholic Owned — Production"
@@ -56,8 +56,8 @@
       "url": "https://v3-vendor.catholicowned.com/",
       "state": "down",
       "status": 301,
-      "ttfb": 654,
-      "total": 654,
+      "ttfb": 344,
+      "total": 344,
       "edge": "lax1",
       "warnMs": 2000,
       "service": "Catholic Owned — Production"
@@ -68,8 +68,8 @@
       "url": "https://v3-cdn.catholicowned.com/",
       "state": "up",
       "status": 403,
-      "ttfb": 669,
-      "total": 669,
+      "ttfb": 294,
+      "total": 295,
       "edge": "lax1",
       "warnMs": 3000,
       "service": "Catholic Owned — Production"
@@ -80,8 +80,8 @@
       "url": "https://backend-staging-5366.up.railway.app/health",
       "state": "up",
       "status": 200,
-      "ttfb": 700,
-      "total": 701,
+      "ttfb": 348,
+      "total": 348,
       "edge": "lax1",
       "warnMs": 3000,
       "service": "Catholic Owned — Staging"
@@ -92,8 +92,8 @@
       "url": "https://marketplace-staging-f930.up.railway.app/us",
       "state": "up",
       "status": 200,
-      "ttfb": 1100,
-      "total": 1139,
+      "ttfb": 1746,
+      "total": 1842,
       "edge": "lax1",
       "warnMs": 5000,
       "service": "Catholic Owned — Staging"
