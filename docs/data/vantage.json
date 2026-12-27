@@ -1,47 +1,47 @@
 {
-  "ts": "2026-12-19T07:01:31.524Z",
+  "ts": "2026-12-27T16:01:10.166Z",
   "results": {
     "https://api.catholicowned.com/health": {
       "ca1": {
         "ok": true,
-        "seconds": 0.179,
+        "seconds": 0.382,
         "detail": "OK"
       },
       "us1": {
         "ok": true,
-        "seconds": 0.05,
+        "seconds": 0.045,
         "detail": "OK"
       },
       "us2": {
         "ok": true,
-        "seconds": 0.159,
+        "seconds": 0.184,
         "detail": "OK"
       },
       "us3": {
         "ok": true,
-        "seconds": 0.193,
+        "seconds": 0.228,
         "detail": "OK"
       }
     },
     "https://www.catholicowned.com/us": {
       "ca1": {
         "ok": true,
-        "seconds": 1.715,
+        "seconds": 0.877,
         "detail": "OK"
       },
       "us1": {
         "ok": true,
-        "seconds": 1.199,
+        "seconds": 0.716,
         "detail": "OK"
       },
       "us2": {
         "ok": true,
-        "seconds": 0.959,
+        "seconds": 0.466,
         "detail": "OK"
       },
       "us3": {
         "ok": true,
-        "seconds": 1.034,
+        "seconds": 0.766,
         "detail": "OK"
       }
     }
